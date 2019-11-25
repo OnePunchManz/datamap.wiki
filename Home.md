@@ -1,8 +1,8 @@
-Welcome to the datamap wiki!
+Welcome to the datamap - gun violence wiki!
 
 Functionality & MVP:
 
-Display Map
+Display Map of gun violence
 
 D3 for Data
 
